@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  # SPA de una sola página: cualquier ruta que no sea un archivo real cae en index.html
+  # (necesario para que /transacciones, /cuentas, etc. funcionen al recargar la página)
+  from = "/*"
+  to = "/index.html"
+  status = 200
